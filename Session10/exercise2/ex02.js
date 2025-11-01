@@ -1,0 +1,10 @@
+let int = 10;
+let i = parseInt("100");
+document.writeln(int);
+console.log(i);
+let f = 20.5;
+document.writeln(f);
+let b = true;
+document.writeln(b);
+let s = "Hà Nội";
+document.writeln(s);
